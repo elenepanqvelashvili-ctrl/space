@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  color: white;
+  font-family: Arial;
+  background: url(./background-home-desktop.jpg);
+}
+
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 80px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  background: rgba(225, 255, 255, 0.1);
+  
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px;
+}
+
+
+.explore {
+  width: 200px;
+  height: 200px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+h1{
+    font-size: 70px;
+}
